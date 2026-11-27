@@ -1,0 +1,39 @@
+# Keil MDK 编译产物
+dm02/MDK-ARM/dm02/
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.map
+*.lnp
+*.dep
+*.crf
+*.lst
+*.htm
+*.scvd
+*.iex
+
+# Keil 用户界面 / 调试配置（含个人路径，不入库）
+*.uvguix.*
+*.uvoptx.bak
+*.uvprojx.bak
+JLinkSettings.ini
+EventRecorderStub.scvd
+
+# 编辑器与 IDE 本地配置
+.vscode/
+.idea/
+.claude/
+*.log
+*.lock
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# MATLAB 缓存 / 自动保存
+*.asv
+*.autosave
+slprj/
